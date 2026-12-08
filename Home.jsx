@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
-import { searchMovies } from "../api";
-import MovieCard from "../components/MovieCard";
+import { searchMovies } from "./api";
+import MovieCard from "./MovieCard";
 
 function Home() {
   const [query, setQuery] = useState("Avengers");
